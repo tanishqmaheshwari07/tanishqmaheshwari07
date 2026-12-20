@@ -1,116 +1,38 @@
-# 💫 About Me
+# Hey, I'm Tanishq 👋
 
-🔭 I’m currently working on
-🏥 AI-powered Unified DevOps and Cloud Engineering Platform using **Spring Boot, JPA , Spring Security & PostgreSQL**
+### Backend Developer | Java & Spring Boot | Cloud & DevOps Enthusiast
 
-👯 I’m looking to collaborate on
-🤝 Java, Spring Boot, Backend & Machine Learning projects
+Building real-world applications and exploring scalable backend systems.
 
-🤝 I’m looking for help with
-🚀 Advanced Backend Development & System Design
-
-🌱 I’m currently learning
-☕ Spring Boot | REST APIs | JPA | PostgreSQL | Docker
-
-💬 Ask me about
-🧠 Java | DSA | Spring Boot | REST APIs | Python | Machine Learning
-
-⚡ Fun fact
-🔥 I learn best by building real-world projects
+- 🔭 Building **InfraXen** — AI-powered DevOps & Cloud Engineering Platform
+- 🌱 Learning **System Design, Spring Boot & Kubernetes**
+- 🤝 Open to collaborating on **Backend, Java & ML projects**
+- ⚡ I believe in learning by building.
 
 ---
 
-## 🌐 Socials
+### 🛠️ Tech Stack
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/tanishq-maheshwari-106a88318/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:tanishqmaheshwari90@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/tanishqmaheshwari07">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb,docker,aws,git,github,maven,postman&theme=dark](https://skillicons.dev/icons?i=java,spring,python,postgres,mysql,mongodb,docker,aws,git,github,maven,postman\&theme=dark)" />
+\</p>
 
 ---
 
-## 💻 Tech Stack
+### 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,spring,maven,postgres,mysql,mongodb,git,github,postman,idea,docker,aws&theme=dark" />
-</p>
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=tanishqmaheshwari07&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=tanishqmaheshwari07\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://streak-stats.demolab.com?user=tanishqmaheshwari07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tanishqmaheshwari07\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-### Backend
-
-* Java
-* Spring Boot
-* Hibernate / JPA
-* REST APIs
-* Maven
-
-### Databases
-
-* PostgreSQL
-* MySQL
-* MongoDB
-
-### Cloud & DevOps
-
-* AWS
-* Docker
-* Git
-* GitHub
-
-### Tools
-
-* Postman
-* IntelliJ IDEA
-
-### Data & Machine Learning
-
-* Python
-* NumPy
-* Pandas
-* Matplotlib
-* Scikit-learn
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqmaheshwari07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tanishqmaheshwari07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-## 📊 GitHub Stats
+### 🌐 Connect With Me
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=tanishqmaheshwari07&theme=dark&hide_border=false&include_all_commits=false&count_private=false"/>
-  <img height="170" src="https://streak-stats.demolab.com/?user=tanishqmaheshwari07&theme=dark&hide_border=false"/>
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/tanishq-maheshwari-106a88318/](https://www.linkedin.com/in/tanishq-maheshwari-106a88318/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>\</a>   \<a href="mailto\:tanishqmaheshwari90\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)"/>\</a>   \<a href="[https://github.com/tanishqmaheshwari07](https://github.com/tanishqmaheshwari07)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)"/>\</a> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=tanishqmaheshwari07&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact"/>
-</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=tanishqmaheshwari07&label=Profile%20Views&color=6366f1&style=flat](https://komarev.com/ghpvc/?username=tanishqmaheshwari07\&label=Profile%20Views\&color=6366f1\&style=flat)" /> \</p>
 
----
-
-## 🚀 Currently Learning
-
-* Advanced Spring Boot
-* JPA & Hibernate
-* REST API Development
-* PostgreSQL
-* Docker
-* Data Structures & Algorithms
-* Backend System Design
-
----
-
-### ✍️ Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=tanishqmaheshwari07&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
+\<p align="center">
+&#x20; \<i>"Great software is built one problem at a time."\</i>
+\</p>
